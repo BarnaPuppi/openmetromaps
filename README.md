@@ -286,3 +286,5 @@ page.
 Possible resources:
 * <https://de.wikipedia.org/wiki/Berolinismus>
 * <https://github.com/derhuerst/vbb-common-places/blob/master/stations.json>
+
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=BarnaPuppi_openmetromaps&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=BarnaPuppi_openmetromaps)
